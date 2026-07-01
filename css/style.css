@@ -350,6 +350,7 @@ footer{border-top:1px solid var(--line); padding:50px 28px 0; background:var(--b
 
 @media (max-width:780px){
   .nav-links{display:none;}
-  .menu-btn{display:flex; align-items:center; justify-content:center;}
+  .menu-btn{display:flex; align-items:center; justify-content:center; position:relative; z-index:70;}
+  .mobile-drawer{display:block;}
   section{padding:64px 20px;}
 }
